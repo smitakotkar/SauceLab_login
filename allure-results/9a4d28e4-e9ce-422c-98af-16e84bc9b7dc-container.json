@@ -1,0 +1,1 @@
+{"uuid":"9a4d28e4-e9ce-422c-98af-16e84bc9b7dc","name":"Setup.closeApp","children":["611ad7b5-cf36-4c4b-8271-905fb77939a5"],"description":"","befores":[],"afters":[{"name":"closeApp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766474460140,"stop":1766474460142}],"start":1766474460140,"stop":1766474460142}

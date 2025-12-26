@@ -1,0 +1,1 @@
+{"uuid":"5222b05a-ddf9-4e2a-93bd-8461698222eb","name":"ddf.CheckData.setUp","children":["84eb94a9-2d90-4951-9970-349ebcc37354"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766642487034,"stop":1766642488713}],"afters":[],"start":1766642487032,"stop":1766642488713}

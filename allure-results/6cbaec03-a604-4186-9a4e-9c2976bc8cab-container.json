@@ -1,0 +1,1 @@
+{"uuid":"6cbaec03-a604-4186-9a4e-9c2976bc8cab","name":"ddf.CheckData.closeMethod","children":["84eb94a9-2d90-4951-9970-349ebcc37354"],"description":"","befores":[],"afters":[{"name":"closeMethod","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766642491189,"stop":1766642491381}],"start":1766642491189,"stop":1766642491381}
